@@ -1,0 +1,101 @@
+% JAMSML manuscript template, built on the standard IEEEtran class.
+% Compile: pdflatex, bibtex, pdflatex, pdflatex
+\documentclass[journal]{IEEEtran}
+
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{eso-pic}
+\usepackage{url}
+
+\newtheorem{theorem}{Theorem}
+
+% Journal logo on the first page
+\AddToShipoutPictureFG*{\AtPageUpperLeft{%
+  \put(45,-22){\includegraphics[height=17pt]{jamsml-logo.pdf}}}}
+
+\begin{document}
+
+\title{Preparation of Manuscripts for the Journal of Applied Mathematics, Statistics and Machine Learning}
+
+\author{First~A.~Author, Second~B.~Author, and Third~C.~Author%
+\thanks{Manuscript received Month DD, YYYY; revised Month DD, YYYY; accepted Month DD, YYYY.}%
+\thanks{F.~A.~Author and S.~B.~Author are with the Department of Name, University Name, City, Country (e-mail: first@university.edu).}%
+\thanks{T.~C.~Author is with the Institute Name, City, Country (e-mail: third@institute.org).}}
+
+\markboth{Journal of Applied Mathematics, Statistics and Machine Learning,~Vol.~XX, No.~XX, Month~YYYY}%
+{Author \MakeLowercase{\textit{et al.}}: Short Title of the Article}
+
+\maketitle
+
+\begin{abstract}
+This template shows the layout of a manuscript for the journal. Write the abstract as a single paragraph of 150--250 words that states the problem, the method, the main results and the conclusion. Do not use references, footnotes or displayed equations in the abstract.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Applied mathematics, machine learning, robotics, statistics.
+\end{IEEEkeywords}
+
+\section{Introduction}
+\IEEEPARstart{T}{his} document is a template for authors. Replace the sample text with your own and keep the class options unchanged. State the problem, review the related work \cite{fisher1922,cortes1995}, and list the contributions of the article.
+
+\section{Methodology}
+\subsection{Model}
+Define all symbols when they first appear. Number displayed equations consecutively, as in the normal density
+\begin{equation}
+  f(x;\mu,\sigma)=\frac{1}{\sigma\sqrt{2\pi}}\exp\!\left(-\frac{(x-\mu)^2}{2\sigma^2}\right),
+  \label{eq:normal}
+\end{equation}
+where $\mu\in\mathbb{R}$ and $\sigma>0$. Refer to it as \eqref{eq:normal}.
+
+\subsection{Theoretical Results}
+\begin{theorem}
+State each result with its assumptions.
+\end{theorem}
+\begin{IEEEproof}
+Give the proof, or move a long proof to the appendix.
+\end{IEEEproof}
+
+\section{Experiments}
+Describe the data, the software and the evaluation measures so that readers can reproduce the results. Table~\ref{tab:results} and Fig.~\ref{fig:sample} show the style of tables and figures.
+
+\begin{table}[!t]
+\caption{Sample Comparison of Methods}
+\label{tab:results}
+\centering
+\begin{tabular}{lcc}
+\toprule
+Method & RMSE & Time (s)\\
+\midrule
+Baseline & 0.00 & 0.0\\
+Proposed & 0.00 & 0.0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.35\columnwidth]{jamsml-mark.png}
+\caption{Sample figure. Place the caption below the figure.}
+\label{fig:sample}
+\end{figure}
+
+\section{Conclusion}
+Summarize the findings, state the limitations and suggest future work.
+
+\appendices
+\section{Additional Details}
+Appendices, if needed, appear before the acknowledgment.
+
+\section*{Acknowledgment}
+Acknowledge funding and support here. Declare any conflict of interest.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\begin{IEEEbiographynophoto}{First A. Author}
+received the degree in Field from University Name, City, in YYYY. Research interests include Topic~1 and Topic~2.
+\end{IEEEbiographynophoto}
+
+\end{document}
