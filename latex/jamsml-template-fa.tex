@@ -1,0 +1,92 @@
+% JAMSML manuscript template (persian). Compile with LuaLaTeX twice.
+\documentclass[journal]{IEEEtran}
+\usepackage{amsmath,amssymb,graphicx,booktabs,eso-pic}
+\usepackage[bidi=basic,layout=columns.counters.tabular.graphics.footnotes]{babel}
+\babelprovide[import,main]{persian}
+\babelprovide[import]{english}
+\babelfont{rm}{Amiri}
+\babelfont{sf}{Amiri}
+\AddToShipoutPictureFG*{\AtPageUpperLeft{%
+  \put(\LenToUnit{\dimexpr\paperwidth-120pt\relax},-22){\includegraphics[height=17pt]{jamsml-logo.pdf}}}}
+\newtheorem{theorem}{قضیه}
+\makeatletter\def\@biblabel#1{\babelsublr{[#1]}}\makeatother
+\begin{document}
+\renewcommand{\abstractname}{چکیده}
+\renewcommand{\IEEEkeywordsname}{واژه‌های کلیدی}
+\renewcommand{\tablename}{جدول}
+\renewcommand{\figurename}{شکل}
+\renewcommand{\refname}{مراجع}
+\renewcommand{\thesection}{\Roman{section}}
+\title{راهنمای تهیه مقاله برای مجله ریاضیات کاربردی، آمار و یادگیری ماشین}
+\author{نویسنده اول، نویسنده دوم، نویسنده سوم%
+\thanks{تاریخ دریافت: روز/ماه/سال؛ تاریخ بازنگری: روز/ماه/سال؛ تاریخ پذیرش: روز/ماه/سال.}%
+\thanks{نویسنده اول و نویسنده دوم: گروه ...، دانشگاه ...، شهر، کشور (رایانامه: first@university.edu).}%
+\thanks{نویسنده سوم: پژوهشگاه ...، شهر، کشور (رایانامه: third@institute.org).}}
+\markboth{مجله ریاضیات کاربردی، آمار و یادگیری ماشین، دوره XX، شماره XX، ماه YYYY}{نویسنده و همکاران: عنوان کوتاه مقاله}
+\maketitle
+\begin{abstract}
+این قالب شیوه صفحه‌آرایی مقاله ارسالی به مجله را نشان می‌دهد. چکیده را در یک بند ۱۵۰ تا ۲۵۰ کلمه‌ای بنویسید و مسئله، روش، نتایج اصلی و نتیجه‌گیری را در آن بیان کنید. در چکیده از ارجاع، پانویس یا فرمول جداگانه استفاده نکنید.
+\end{abstract}
+\begin{IEEEkeywords}
+آمار، ریاضیات کاربردی، رباتیک، یادگیری ماشین.
+\end{IEEEkeywords}
+
+\section{مقدمه}
+این سند قالبی برای نویسندگان است. متن خود را جایگزین متن نمونه کنید و سبک‌ها را تغییر ندهید. مسئله را بیان کنید، پیشینه پژوهش را مرور کنید [1]، [2] و دستاوردهای مقاله را برشمارید.
+
+\section{روش پژوهش}
+\subsection{مدل}
+همه نمادها را در نخستین کاربرد تعریف کنید. فرمول‌های جداگانه را به ترتیب شماره‌گذاری کنید، مانند چگالی توزیع نرمال
+\begin{equation}
+  f(x;\mu,\sigma)=\frac{1}{\sigma\sqrt{2\pi}}\exp\!\left(-\frac{(x-\mu)^2}{2\sigma^2}\right)
+\end{equation}
+که در آن $\sigma>0$ است. به این رابطه با شماره (1) ارجاع دهید.
+
+\subsection{نتایج نظری}
+\begin{theorem}
+هر نتیجه را همراه با فرض‌های آن بیان کنید.
+\end{theorem}
+\noindent\textit{اثبات:} اثبات را بیاورید، یا اثبات طولانی را به پیوست منتقل کنید. \hfill$\blacksquare$
+
+\section{آزمایش‌ها}
+داده‌ها، نرم‌افزار و معیارهای ارزیابی را چنان شرح دهید که خوانندگان بتوانند نتایج را بازتولید کنند. جدول I و شکل 1 شیوه نمایش جدول و شکل را نشان می‌دهند.
+
+\begin{table}[!t]
+\caption{مقایسه نمونه روش‌ها}
+\centering
+\begin{tabular}{rcc}
+\toprule
+روش & RMSE & زمان (ثانیه)\\
+\midrule
+پایه & 0.00 & 0.0\\
+پیشنهادی & 0.00 & 0.0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.35\columnwidth]{jamsml-mark.png}
+\caption{شکل نمونه. عنوان زیر شکل قرار می‌گیرد.}
+\end{figure}
+
+\section{نتیجه‌گیری}
+یافته‌ها را جمع‌بندی کنید، محدودیت‌ها را بیان کنید و کارهای آینده را پیشنهاد دهید.
+
+\section*{پیوست: جزئیات تکمیلی}
+پیوست‌ها، در صورت وجود، پیش از سپاسگزاری می‌آیند.
+
+\section*{سپاسگزاری}
+از حامیان مالی و معنوی نام ببرید و هرگونه تعارض منافع را اعلام کنید.
+
+\begin{thebibliography}{1}
+\bibitem{fisher1922}
+\foreignlanguage{english}{R.~A. Fisher, ``On the mathematical foundations of theoretical statistics,'' \emph{Philos. Trans. Roy. Soc. London A}, vol.~222, pp.~309--368, 1922.}
+\bibitem{cortes1995}
+\foreignlanguage{english}{C.~Cortes and V.~Vapnik, ``Support-vector networks,'' \emph{Mach. Learn.}, vol.~20, no.~3, pp.~273--297, 1995.}
+\end{thebibliography}
+
+\begin{IEEEbiographynophoto}{نویسنده اول}
+مدرک ... در رشته ... را در سال YYYY از دانشگاه ... دریافت کرده است. زمینه‌های پژوهشی: موضوع اول و موضوع دوم.
+\end{IEEEbiographynophoto}
+\end{document}

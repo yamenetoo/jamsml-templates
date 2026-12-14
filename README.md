@@ -1,17 +1,30 @@
-# JAMSML manuscript templates
+# JAMSML manuscript templates · قوالب المقالات · قالب مقالات
 
-Logo and author templates for the **Journal of Applied Mathematics, Statistics and Machine Learning**.
+| Language · اللغة · زبان | Word | LaTeX sample |
+|---|---|---|
+| English | [docx](word/jamsml-template.docx) | [PDF](latex/jamsml-template.pdf) |
+| العربية | [docx](word/jamsml-template-ar.docx) | [PDF](latex/jamsml-template-ar.pdf) |
+| فارسی | [docx](word/jamsml-template-fa.docx) | [PDF](latex/jamsml-template-fa.pdf) |
 
-| File | Use |
-|---|---|
-| [`word/jamsml-template.docx`](word/jamsml-template.docx) | Microsoft Word template |
-| [`jamsml-latex-template.zip`](jamsml-latex-template.zip) | LaTeX template (upload to Overleaf or unzip locally) |
-| [`latex/jamsml-template.pdf`](latex/jamsml-template.pdf) | Sample of the LaTeX output |
-| [`logo/`](logo/) | Journal logo (SVG, PNG, PDF) |
+LaTeX sources for all three languages: [`jamsml-latex-template.zip`](jamsml-latex-template.zip) · Logo: [`logo/`](logo/)
 
-Both templates follow the two-column IEEE journal layout. The LaTeX version uses the standard
-`IEEEtran` class (included in TeX Live, MiKTeX and Overleaf).
-
-Compile: `pdflatex jamsml-template && bibtex jamsml-template && pdflatex jamsml-template && pdflatex jamsml-template`
-
+## English
+Author templates for the **Journal of Applied Mathematics, Statistics and Machine Learning**, in the two-column IEEE journal layout.
+Compile the English LaTeX file with pdfLaTeX (plus BibTeX) and the Arabic and Persian files with **LuaLaTeX** (Amiri font, included in TeX Live and Overleaf).
 This journal is not affiliated with or endorsed by IEEE.
+
+## العربية
+<div dir="rtl">
+
+قوالب المؤلفين في **مجلة الرياضيات التطبيقية والإحصاء وتعلم الآلة** بتنسيق مجلات IEEE ذي العمودين.
+يُترجم ملف LaTeX العربي باستخدام **LuaLaTeX**. المجلة غير تابعة لمنظمة IEEE.
+
+</div>
+
+## فارسی
+<div dir="rtl">
+
+قالب‌های نویسندگان **مجله ریاضیات کاربردی، آمار و یادگیری ماشین** با صفحه‌آرایی دوستونی مجلات IEEE.
+فایل LaTeX فارسی را با **LuaLaTeX** کامپایل کنید. این نشریه وابسته به IEEE نیست.
+
+</div>

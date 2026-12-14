@@ -1,0 +1,92 @@
+% JAMSML manuscript template (arabic). Compile with LuaLaTeX twice.
+\documentclass[journal]{IEEEtran}
+\usepackage{amsmath,amssymb,graphicx,booktabs,eso-pic}
+\usepackage[bidi=basic,layout=columns.counters.tabular.graphics.footnotes]{babel}
+\babelprovide[import,main]{arabic}
+\babelprovide[import]{english}
+\babelfont{rm}{Amiri}
+\babelfont{sf}{Amiri}
+\AddToShipoutPictureFG*{\AtPageUpperLeft{%
+  \put(\LenToUnit{\dimexpr\paperwidth-120pt\relax},-22){\includegraphics[height=17pt]{jamsml-logo.pdf}}}}
+\newtheorem{theorem}{مبرهنة}
+\makeatletter\def\@biblabel#1{\babelsublr{[#1]}}\makeatother
+\begin{document}
+\renewcommand{\abstractname}{الملخص}
+\renewcommand{\IEEEkeywordsname}{الكلمات المفتاحية}
+\renewcommand{\tablename}{الجدول}
+\renewcommand{\figurename}{الشكل}
+\renewcommand{\refname}{المراجع}
+\renewcommand{\thesection}{\Roman{section}}
+\title{إعداد المقالات لمجلة الرياضيات التطبيقية والإحصاء وتعلم الآلة}
+\author{المؤلف الأول، المؤلف الثاني، المؤلف الثالث%
+\thanks{استُلم المقال في اليوم/الشهر/السنة؛ ونُقّح في اليوم/الشهر/السنة؛ وقُبل في اليوم/الشهر/السنة.}%
+\thanks{المؤلف الأول والمؤلف الثاني: قسم ...، جامعة ...، المدينة، البلد (البريد الإلكتروني: first@university.edu).}%
+\thanks{المؤلف الثالث: معهد ...، المدينة، البلد (البريد الإلكتروني: third@institute.org).}}
+\markboth{مجلة الرياضيات التطبيقية والإحصاء وتعلم الآلة، المجلد XX، العدد XX، الشهر YYYY}{المؤلف وآخرون: العنوان المختصر للمقال}
+\maketitle
+\begin{abstract}
+يبيّن هذا القالب تنسيق المقال المقدَّم إلى المجلة. اكتب الملخص في فقرة واحدة من 150 إلى 250 كلمة تعرض المسألة والمنهجية وأهم النتائج والخلاصة. لا تستخدم المراجع أو الحواشي أو المعادلات المنفصلة في الملخص.
+\end{abstract}
+\begin{IEEEkeywords}
+الإحصاء، تعلم الآلة، الرياضيات التطبيقية، الروبوتات.
+\end{IEEEkeywords}
+
+\section{المقدمة}
+هذه الوثيقة قالب للمؤلفين. ضع نصك مكان النص التوضيحي مع الإبقاء على التنسيقات كما هي. حدّد المسألة، واستعرض الدراسات السابقة [1]، [2]، ثم اذكر إسهامات المقال.
+
+\section{المنهجية}
+\subsection{النموذج}
+عرّف جميع الرموز عند أول ظهور لها. رقّم المعادلات المنفصلة تسلسلياً، كما في دالة الكثافة الطبيعية
+\begin{equation}
+  f(x;\mu,\sigma)=\frac{1}{\sigma\sqrt{2\pi}}\exp\!\left(-\frac{(x-\mu)^2}{2\sigma^2}\right)
+\end{equation}
+حيث $\sigma>0$. ويُشار إليها بالرقم (1).
+
+\subsection{النتائج النظرية}
+\begin{theorem}
+اذكر كل نتيجة مع فرضياتها.
+\end{theorem}
+\noindent\textit{البرهان:} قدّم البرهان، أو انقل البرهان الطويل إلى الملحق. \hfill$\blacksquare$
+
+\section{التجارب}
+صف البيانات والبرمجيات ومقاييس التقييم بما يمكّن القراء من إعادة إنتاج النتائج. يوضّح الجدول I والشكل 1 طريقة عرض الجداول والأشكال.
+
+\begin{table}[!t]
+\caption{مقارنة توضيحية بين الطرق}
+\centering
+\begin{tabular}{rcc}
+\toprule
+الطريقة & RMSE & الزمن (ثانية)\\
+\midrule
+الأساسية & 0.00 & 0.0\\
+المقترحة & 0.00 & 0.0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.35\columnwidth]{jamsml-mark.png}
+\caption{شكل توضيحي. يوضع العنوان أسفل الشكل.}
+\end{figure}
+
+\section{الخاتمة}
+لخّص النتائج، واذكر حدود الدراسة، واقترح أعمالاً مستقبلية.
+
+\section*{الملحق: تفاصيل إضافية}
+توضع الملاحق، إن وُجدت، قبل الشكر والتقدير.
+
+\section*{الشكر والتقدير}
+اذكر جهات التمويل والدعم، وصرّح بأي تضارب في المصالح.
+
+\begin{thebibliography}{1}
+\bibitem{fisher1922}
+\foreignlanguage{english}{R.~A. Fisher, ``On the mathematical foundations of theoretical statistics,'' \emph{Philos. Trans. Roy. Soc. London A}, vol.~222, pp.~309--368, 1922.}
+\bibitem{cortes1995}
+\foreignlanguage{english}{C.~Cortes and V.~Vapnik, ``Support-vector networks,'' \emph{Mach. Learn.}, vol.~20, no.~3, pp.~273--297, 1995.}
+\end{thebibliography}
+
+\begin{IEEEbiographynophoto}{المؤلف الأول}
+حصل على درجة ... في تخصص ... من جامعة ... عام YYYY. تشمل اهتماماته البحثية: الموضوع الأول والموضوع الثاني.
+\end{IEEEbiographynophoto}
+\end{document}
