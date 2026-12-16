@@ -42,3 +42,7 @@ For Arabic and Persian, select LuaLaTeX and the corresponding source file. Repla
 فایل LaTeX فارسی را با **LuaLaTeX** کامپایل کنید. این نشریه وابسته به IEEE نیست.
 
 </div>
+
+## Feedback on the templates
+
+If these Word or LaTeX templates are useful, star this repository to bookmark the resources. Report compilation or formatting issues through [GitHub Issues](https://github.com/yamenetoo/jamsml-templates/issues), including the template language, compiler and a minimal example.
